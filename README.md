@@ -1,7 +1,7 @@
 ## EX No : 2 
 ## Create a player movement using character, collectable, player health and score
 ### Name : SRINITHI V
-### Register Number : 212223115003
+### Reg No : 212223115003
 ## Aim
 Create a playable third-person character in Unreal Engine that can move and run, collect coin-like collectibles, track a Score and Player Health, and display both on-screen (UI). 
 
